@@ -6,5 +6,6 @@ Features:
 
 
 
-
-<img width="2833" height="1611" alt="image" src="https://github.com/user-attachments/assets/1fbf276c-47d2-4935-abbe-42f7ccec7cd0" />
+<p align="center">
+<img width="700"  alt="image" src="https://github.com/user-attachments/assets/1fbf276c-47d2-4935-abbe-42f7ccec7cd0" />
+</p>
