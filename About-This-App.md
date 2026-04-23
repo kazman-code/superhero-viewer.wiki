@@ -1,0 +1,1 @@
+A simple PWA built with Ionic, Angular standalone Components, Capacitor, and Ionic Storage. Includes vibration, dark mode, favourites, and API Integration.
