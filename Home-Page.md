@@ -3,10 +3,15 @@ Users can navigate to all major features.
 
 Features:
 Navigate to the Heroes list
+
 View saved favourites
+
 Open Settings
+
 Browse a grid of shuffled characters
+
 Press them to open up information about them
+
 Vibration on all buttons and hero taps
 
 
